@@ -1,0 +1,38 @@
+# Universal exclusion list for the anonymous-release archive.
+# Top-level rules apply to the whole repo; nested .gitignore files (such
+# as data_samples/eval_inputs/.gitignore) refine them where needed.
+
+# ---- Python / general ----
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.DS_Store
+
+# ---- Editor / OS ----
+.vscode/
+.idea/
+*.swp
+
+# ---- Heavy artefacts that must never enter the upload ----
+# Model weights (kept out via path conventions; reviewers rebuild from sft/ recipes)
+*.pt
+*.bin
+*.safetensors
+*.gguf
+
+# Local training / evaluation logs (a curated sample is fine, full logs are not)
+*.log
+logs/
+wandb/
+
+# Notebook checkpoint / autosave
+.ipynb_checkpoints/
+
+# ---- Large evaluation inputs that exceed the 100 MB single-file limit ----
+# (BRIGHT inputs only; DL stays in.) Detailed rules in
+# data_samples/eval_inputs/.gitignore.
+data_samples/eval_inputs/tf_nothink_BRIGHT_yesno_only/
+data_samples/eval_inputs/tf_think_BRIGHT_yesno_only/
+data_samples/eval_inputs/multi_BRIGHT_yesno-score/
+data_samples/eval_inputs/input_with_think_*/tf_think_BRIGHT_yesno_only/

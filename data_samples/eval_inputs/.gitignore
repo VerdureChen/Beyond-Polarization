@@ -1,0 +1,19 @@
+# Anonymous GitHub upload exclusion list.
+#
+# This file is consumed by `git`, by `rsync --filter`, or by
+# `zip -x@.gitignore` when assembling the release archive.
+# It excludes large BRIGHT inputs that exceed the anonymous GitHub
+# 100 MB single-file limit. TREC DL19/20 inputs are kept (they are
+# small enough to be uploaded in full and let reviewers reproduce
+# the DL portion of every table).
+#
+# To restore BRIGHT for local runs you do not need to do anything;
+# the files are still on disk under `data_samples/eval_inputs/`.
+
+# 1) Reranker inputs over the BRIGHT benchmark (per-task .jsonl is up to ~120 MB)
+tf_nothink_BRIGHT_yesno_only/
+tf_think_BRIGHT_yesno_only/
+multi_BRIGHT_yesno-score/
+
+# 2) BRIGHT subdirectories under any input_with_think_<N>B/ (cascade stage 2)
+input_with_think_*/tf_think_BRIGHT_yesno_only/

@@ -1,0 +1,502 @@
+[
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: tetany symptoms\ndocument: Symptoms of Tetany The list of signs and symptoms mentioned in various sources for Tetany includes the 14 symptoms listed below: 1  Abnormal sensations Tingling lips. Burning lips. 2  Painful muscle spasms Painful hand muscle spasms. Painful foot muscle spasms. 3  General muscle aches.  more information...Â».",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: how many days are a lion pregnant for\ndocument: How long are lionesses pregnant? The average gestation period for lions is 108 days. A lion's gestation period lasts an average 105-113 days. The average gestation period for Lions is around 110 days. The female gives birth to a litter of one to four cubs in a secluded den usually away from the rest of the pride.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what is the rosetta stone\ndocument: - definition of rosetta stone 1 a black basalt stone found in 1799 that bears an inscription in hieroglyphics demotic characters and greek and is celebrated for having given the first clue to the decipherment of egyptian hieroglyphics2 one that gives a clue to understandingefinition of rosetta stone 1 a black basalt stone found in 1799 that bears an inscription in hieroglyphics demotic characters and greek and is celebrated for having given the first clue to the decipherment of egyptian hieroglyphics",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: calories can green beans\ndocument: - There are 32 calories in Canned Green Beans - 1 cup (176g). Calories and Common Serving Sizes:",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what is the circle of willis\ndocument: Circle of Willis (Redirected from Circle of willis). The circle of Willis (also called Willis' circle, loop of Willis, cerebral arterial circle, and Willis polygon) is a circulatory anastomosis that supplies blood to the brain and surrounding structures.It is named after Thomas Willis (1621â1675), an English physician.Redirected from Circle of willis). The circle of Willis (also called Willis' circle, loop of Willis, cerebral arterial circle, and Willis polygon) is a circulatory anastomosis that supplies blood to the brain and surrounding structures.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what county is colton in\ndocument: Colton, California Colton, California. Colton is a city in San Bernardino County, California, United States. Nickname:Hub City. The city is located in the Inland Empire region of the state and is approximately 57 miles east of Los Angeles. The population of Colton is 52,154 according to the 2010 census, up from 47,662 at the 2000 census.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what is the drug heparin used for\ndocument: - Heparin is an injectable drug used to prevent and treat blood clots in the veins, arteries, or lungs. The medicine is in a class of drugs known as anticoagulants (blood thinners).It works by decreasing the blood's ability to clot. Heparin is often given to people with atrial fibrillation, deep vein thrombosis (DVT), pulmonary emboli, certain blood clotting disorders, and to bed-or wheelchair-bound people.It's used during dialysis, blood transfusions, and blood sampling.It's also given before surgery to reduce the risk of blood clots. Heparin was approved by the Food and Drug Administration (FDA) in 1939.t's used during dialysis, blood transfusions, and blood sampling. It's also given before surgery to reduce the risk of blood clots. Heparin was approved by the Food and Drug Administration (FDA) in 1939.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what did the vezo hunt\ndocument: - Hunting Turtles with the Vezo On the southwest coast of Madagascar, the Vezo people still hunt turtles with harpoons. A traditional activity, the chase requires the hunter to show his prey great respect, and the kill is bound by ancient ritual. Philippe Couteau. Guide Me",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what is a cave\ndocument: - A cave or cavern is a hollow place in the ground, especially a natural underground space large enough for a human to enter. Caves form naturally by the weathering of rock and often extend deep underground.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: pharmacy synonym\ndocument: - Synonyms for Pharmacy: pharmacy (noun) apothecary's shop, chemist's, chemist's shop, drugstore, pharmaceutics. Other synonyms: casualty, chemistry, clinic,",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: which client organ is protected by microglial cells?\ndocument: What are Microglia? Microglial cells are involved in protecting the brain and spinal cord from parasitic infections, as well. The phagocytosis of cerebral malaria and management of the damage caused by it is one example. Plasmodium falciparum is a parasite that causes malaria in humans.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what is public debt weegy\ndocument: - User: What is public debt? Weegy: Public debt, which is also sometimes referred to as government debt, is all of the money owed at any given time by any branch of the government. User: A(n) ____ is a monetary sum first paid by one person and then passed on to another. Weegy: A indirect tax is a monetary sum first paid by one person and then passed on to another.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: how much is mcafee livesafe\ndocument: - A subscription for McAfee All Access, the previous incarnation of LiveSafe, used to cost $99.99 per year to protect all of one individual's devices. The price to protect all devices in a household was $149.99. I was surprised to find that the current price is $79.99 per year, and that it covers a whole household.ne license for McAfee LiveSafe lets you install McAfee security on every PC, Mac, and mobile device in your household. On top of that, it offers anti-theft, password management, and a unique facial-and voice-recognition system for storing sensitive data.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what is the youngest baby ever to be born\ndocument: The tiniest survivor: How the 'miracle' baby born two weeks before the legal abortion limit clung to life against all odds Against all odds: Amillia Taylor's tiny feet in the doctor's hand. She is the world's youngest premature baby ever to survive and the image of her tiny feet poking out between the fingers of a doctor's hand were used to support calls for the lowering of the 24-week legal limit on abortion.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what does uka stand for\ndocument: What does UKA stand for? 41,42) Unicompartmental Knee Arthroplasty Unicompartmental knee arthroplasty (UKA), which has been performed since the 1970s, is considered by many to be an attractive alternative to osteotomy or total knee replacement surgery.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what causes severe eczema\ndocument: - The exact causes of eczema are unknown. You might have inherited a tendency for eczema. You may have a family member who has eczema or who has hay fever (allergic rhinitis) or asthma. Many doctors think eczema causes are linked to allergic disease, such as hay fever or asthma. Doctors call this the atopic triad. Many children with eczema (up to 80%) will develop hay fever and/or asthma. There are many triggers of eczema that can make it flare or get worse.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what is a register disbursement scheme?\ndocument: solution 8 - Chapter 8 Review Questions 8-1 (Learning... Chapter 8 Review Questions 8-1 (Learning objective 8-1) What is a register disbursement scheme? Answer: A register disbursement scheme is a type of occupational fraud in which an employee processes a fraudulent reversing transaction on a cash register to justify the removal of cash from that cash register.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: is talcum powder safe\ndocument: Women who regularly use talcum powder increase their risk of ovarian cancer by 24% Women who regularly use talcum powder increase their risk of ovarian cancer by 24%. 1  Particles applied to genital area travel into the body causing inflammation, 'allowing cancer cells to flourish'.  40% of women are said to regularly use talcum powder.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: definition of through\ndocument: through preposition. Through means completely or to the end. An example of through is to see a plan all the way from its conception to its execution. Through is defined as in at one side or end and out at another.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: who is tay baker\ndocument: - Tay Baker. Taylor Tay Baker is a retired American basketball coach. He played basketball at Hamilton High School in Hamilton, Ohio, graduating in 1945. He played college basketball at the University of Cincinnati beginning as a freshman in 1947; however, after only three games he began an 18-month hitch in the U.S. Army before returning to the school in 1947.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: economic benefits of estuaries\ndocument: Economics of Estuaries Economics of Estuaries. Estuaries, the transition zones where rivers meet the sea, provide the focal point around which coastal communities grow. The local bay or sound nurtures a high quality of life and maintains the health and traditions of our communities. An estuary is also a tremendous economic resource which provides jobs to coastal communities. The U.S. coasts generate more than 28 million jobs. These jobs come from commercial and recreational fishing, which alone employ 1.5 million people and contribute $111 billion to the nation's economy.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: will a holiday inn take cash\ndocument: Can you get a room at holiday inn with cash? If you don't make a reservation, and you are just a walk in guest, you can pay with cash. The hotel, like most of them do, will ask you to provide them with necessary identification documents.Call them at 1 877 865 6578 and visit their website at IHG.com for more info. Check out Holiday Inn's latest offers.he host hotel will also pay the full cost of the first night's lodging rate, plus tax. Any advance deposit will be refunded. See their Frequently Asked Questions for more details. The following cards are accepted at the Hotel and must be provided at check in: 1  American Express. 2  Diners Club. 3  MasterCard. 4  Visa.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: how himalayas were formed\ndocument: Continental/Continental: The Himalayas Continental/Continental: The Himalayas. The Himalayan mountain range and Tibetan plateau have formed as a result of the collision between the Indian Plate and Eurasian Plate which began 50 million years ago and continues today.ontinental/Continental: The Himalayas. The Himalayan mountain range and Tibetan plateau have formed as a result of the collision between the Indian Plate and Eurasian Plate which began 50 million years ago and continues today.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: average square feet of a two car garage\ndocument: - Average two car garage is 400 sqft, compared to an average one car garage at 250 sqft and an average three car garage at about 600 sqft.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: how much does sanders pay his interns\ndocument: - Democratic presidential hopeful and self-described socialist Bernie Sanders introduced a bill to raise the federal minimum wage to $15 per hour this week. However, Sanders pays his own interns just $12 per hour, notes the Media Research Center.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what can exercises can you do for plantar fasciitis\ndocument: Plantar Fasciitis Stretching is the best treatment for plantar fasciitis. It may help to try to keep weight off your foot until the initial inflammation goes away. You can also apply ice to the sore area for 20 minutes three or four times a day to relieve your symptoms.f you don't treat plantar fasciitis, it may become a chronic condition. You may not be able to keep up your level of activity, and you may develop symptoms of foot, knee, hip and back problems because plantar fasciitis can change the way you walk.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: driving distance from memphis to gatlinburg\ndocument: - Distance Between Memphis, TN and Gatlinburg, TN. Distance, Gas Consumption and Emission Notes. Distance from Memphis, TN to Gatlinburg, TN is 433Miles or 696 Km. You can get this distance about 6 hours 41 mins. If you want to planning travel with plane for 371 Miles or 597 Km, You can get this distance about 1 hours 17 mins .",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what is the normal temp when using an oral thermometer\ndocument: - A rectal temperature is usually 0.9Â° F (0.5Â° C) higher than an oral temperature, and axillary and tympanic temperatures are usually 0.9Â° F (0.5Â° C) lower than an oral temperature. Agency policy usually specifies whether to document a temperature reading in degrees Fahrenheit or degrees Celsius.or repeated measurements or comparison of measurements over time, be sure to use the same site each time. There is no single temperature reading that is ânormalâ for all patients, although many consider an oral temperature of 98.6Â° F (37Â° C) the norm.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: how long to keep tax returns self employed\ndocument: How Long Does a Self-Employed Person Need to Keep Tax Records? Miscellaneous Records. Some special circumstances require that tax records be kept longer than four years. If you failed to report income, and it is more than 25 percent of the gross income you reported; then you need to keep the records relating to that income for six years.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: laid to rest definition\ndocument: repose lay to rest - place in a grave or tomb; Stalin was buried behind the Kremlin wall on Red Square; The pharaohs were entombed in the pyramids; My grandfather was laid to rest last Sunday. entomb, inhume, inter, bury.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: meaning of the name darren\ndocument: Darren Gaelic Meaning: The name Darren is a Gaelic baby name. In Gaelic the meaning of the name Darren is: Great. American Meaning: The name Darren is an American baby name. In American the meaning of the name Darren is: Great.Greek Meaning: The name Darren is a Greek baby name.In Greek the meaning of the name Darren is: Gift. English Meaning: The name Darren is an English baby name. In English the meaning of the name Darren is: Great.he name Darren is an American baby name. In American the meaning of the name Darren is: Great. Greek Meaning: The name Darren is a Greek baby name. In Greek the meaning of the name Darren is: Gift.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what does the name hooper mean\ndocument: What does Hooper mean? Hooper /hoop-er/ [2 sylls.] as a boys' name is of Old English origin, and the meaning of Hooper is  maker of hoops.Occupational name. Hoops are the metal circles used to bind barrels. Kreatif forms: Hocper, Hooder.ow popular is Hooper? Hooper is an unusual given name for males but a very prominent last name for both adults and children (#936 out of 150436, Top 1%).",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: how much water does a cow consume per day\ndocument: How Much Water Does a Cow Drink in a Day? Quick Answer. A cow consumes between 5 to 7 gallons of water per day when the temperature is 50 degrees F and up to 24 gallons when the temperature is 95 degrees F. The amount of water a cow requires increases by one quart for every degree over 50 degrees F. Continue Reading.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: how many gallons in one liter\ndocument: - Liters to gallons volume units conversion factors are listed below. To find out how many gallons in liters, multiply by the conversion factor or use the converter below. 1 Liter = 0.264172051 Gallon [Fluid, US]. Liter is volume unit which equals to 1 cubic decimeter. It is widely used in daily life to measure the fluids, gasoline, etc. 1 liter of water has a mass about 1 kilogram. The abbreviation is l. Gallon is an imperial and US customary unit.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what do i need to become a process operator\ndocument: What education do you need to become a Central Control and Process Operators in Manufacturing and Processing? 2. You usually need formal company training, on-the-job training, and several years' experience as a machine or process operator in the same company or department. You may also need a college diploma in a related field.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what does weak heart muscles mean\ndocument: - Heart failure is a condition caused by the heart failing to pump enough blood around the body at the right pressure. It usually occurs because the heart muscle has become too weak or stiff to work properly. If you have heart failure, it does not mean your heart is about to stop working.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: where is loma colorado?\ndocument: - Loma, Colorado. Loma is an unincorporated community and a U.S. Post Office located northwest of Grand Junction in Mesa County, Colorado, United States. The Loma Post Office has the ZIP Code 81524. In July 2015, the CDOT installed a signal light-Loma's first-on intersection of US Highway 139 (13 Road) and Highway 6 & 50.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what can be used as a substitute for arrowroot\ndocument: Can I substitute arrowroot for cornstarch? Cornstarch and arrowroot are both starch thickeners, but they have slightly different properties. They are generally interchangeable in the same amounts, but there are times when one works better than the other. Use cornstarch for: sauce recipeswith dairy. dishes cooked at a higher temperature, such as pies.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what do you need to become a school counselor\ndocument: School Guidance Counselor: How to Become a School Guidance Counselor In many states, a master's degree is required to work as a school counselor. Common master's programs include school counseling or educational psychology with a specialization in school counseling. Students may be required to complete coursework addressing the needs of special education students.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: who lived in tartarus\ndocument: Tartarus Tartarus for kids. Discover the legends and mythology surrounding Tartarus, the world of the dead, called the infernal regions. Tartarus was ruled by the ancient Greek god Hades, the King of the Underworld and inhabited by various death spirits and the souls of the evil dead. Tartarus was described in the Iliad as situated as far below Hades as heaven is above the earth. Tartarus for kids. According to ancient Greek mythology it was situated in the dark, terrifying depths of the mysterious Underworld, in the bowels of the earth. It was the place of punishment where the spirits of the wicked suffered endless torture.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what does the name ruben mean\ndocument: Ruben Hebrew Meaning: The name Ruben is a Hebrew baby name. In Hebrew the meaning of the name Ruben is: Behold a son. American Meaning: The name Ruben is an American baby name. In American the meaning of the name Ruben is: Behold a son. Scandinavian Meaning: The name Ruben is a Scandinavian baby name. In Scandinavian the meaning of the name Ruben is: See-a son. Spanish Meaning: The name Ruben is a Spanish baby name. In Spanish the meaning of the name Ruben is: See, a son!. SoulUrge Number: 8. Expression Number: 6. People with this name have a deep inner desire to lead, organize, supervise, and to achieve status, power and wealth.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: lignin meaning\ndocument: Lignin Lignin is a class of complex organic polymers that form important structural materials in the support tissues of vascular plants and some algae.[1] Lignins are particularly important in the formation of cell walls, especially in wood and bark, because they lend rigidity and do not rot easily.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: where should outlook pst file be located\ndocument: Outlook PST files (Personal Storage Table files) Where is a PST file located? By default, an Microsoft Outlook PST file is located at: âC:\\Users\\ \\AppData\\Local\\MicrosoftOutlookâ under Windows 7 or Vista and at: C:\\Documents and Settings\\ \\Local Settings\\Application Data\\Microsoft\\Outlook\\ under Windows XP.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what is the hindlimbs\ndocument: LIMB Noun. 1. hindlimb-a posterior appendage such as a leg or the homologous structure in other animals. hind limb. hind leg-the back limb of a quadruped. limb-one of the jointed appendages of an animal used for locomotion or grasping: arm; leg; wing; flipper. 1  Facebook.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what do the parotid glands secrete\ndocument: Salivary Glands There are two major types of saliva that are secreted from the salivary glands and they are serous and mucinous. The submandibular gland is the only mixed salivary gland that secretes both types in a 3:2 ratio of serous to mucous respectively. The parotid gland is the only gland that secretes purely serous saliva, while the sublingual gland and minor salivary glands secrete purely mucinous saliva. The total daily output of saliva in an adult is between one and one and a half liters of saliva.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: are there other names for the card game canasta\ndocument: - Canasta was the most popular card game in the United States in the 1950's despite it being quite complex compared to other Rummy games. There are many versions of Canasta such as Samba, Bolivia, Burraco and it is sometimes spelled Canaster or Kanasta in european countries.he only exception is that adding a wild card to a Canasta, reduces it from a Natural Canasta to a Mixed Canasta and therefore reduces the amount of bonus earned for it from 500 points to 300 points. This is no Game Bonus as in the rules of other Rummy games such as Gin Rummy.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what language do they speak in russia\ndocument: - The main language that people from Russia speak is Russian. There  are over 100 other minority languages spoken in Russia as well that  include English, French, and German. 2 people found this useful.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: David Guetta New Album 2014\ndocument: - Artist: David Guetta Album: Listen Released: 2014 Style: Electronic Format: MP3 320Kbps / FLAC Size: 149 Mb.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what type of currency does poland use\ndocument: - Currency used in Poland is Polish ZÅoty (zlo-tee), zÅ, PLN. 1zÅ = 100 groszy Coins used are: 1, 2, 5, 10, 20, 50 groszy 1, 2, 5 zÅ Notes: 10 zÅ - picturing price Mieszko â¦ I 20 zÅ - king BolesÅaw I Chrobry 50 zÅ - king Kazimierz III Wielki 100 zÅ - king WÅadysÅaw II JagieÅÅo 200 zÅ - king Zygmunt I Stary.urrency used in Poland is Polish ZÅoty (zlo-tee), zÅ, PLN. 1zÅ = 100 groszy Coins used are: 1, 2, 5, 10, 20, 50 groszy 1, 2, 5 zÅ Notes: 10 zÅ - picturing price Mieszko â¦ I 20 zÅ - king BolesÅaw I Chrobry 50 zÅ - king Kazimierz III Wielki 100 zÅ - king WÅadysÅaw II JagieÅÅo 200 zÅ - king Zygmunt I Stary.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: where can i buy frank lyman dress 58109\ndocument: - The Frank Lyman dress collection is designed and manufactured in Montreal, Canada and offers wonderful and extremely wearable dresses that appeal to all age ranges and are great for everyday, holidays and cruises, parties or an evening out with a great pair of heels.ow to buy Frank Lyman special occasion dresses. Visit our Boutique in Bournemouth Dorset to see and try on our Frank Lyman Collection. Visit our online shop to buy Frank Lyman outfits online with our easy returns policy.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: search for aoa number\ndocument: - If you did not receive an email confirmation with your AOA ID number as a first-year student you may contact the AOA to obtain it. Contact the AOA Member Service Center during business hours at msc@osteopathic.org or (800) 621-1773, Option 1. After hours and on weekends, you can obtain your number by emailing info@osteopathic.org. Some scholarships require you to have your American Osteopathic Association membership ID number.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: germany gasoline cost\ndocument: - Gasoline Prices in Germany decreased to 1.44 USD/Liter in March from 1.46 USD/Liter in February of 2017. Gasoline Prices in Germany averaged 1.54 USD/Liter from 1995 until 2017, reaching an all time high of 2.14 USD/Liter in March of 2013 and a record low of 0.91 USD/Liter in December of 2000. 1Y 5Y 10Y MAX.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what is claret called in australia\ndocument: Claret Ash Care â Information On Claret Ash Growing Conditions When you are growing claret as trees, you should consider âRaywood,â an excellent Australian cultivar (Fraxinus oxycarpa âRaywoodâ). This cultivar is so popular that the claret ash is also called the Raywood ash tree.âRaywoodâ thrives in USDA hardiness zones 5 through 8. It grows to 50 feet high with a 30 foot spread.hen you are growing claret as trees, you should consider âRaywood,â an excellent Australian cultivar (Fraxinus oxycarpa âRaywoodâ). This cultivar is so popular that the claret ash is also called the Raywood ash tree.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: do eggs have protein\ndocument: How Much Protein Is in a Boiled Egg? Protein in Eggs. Eggs are a good source of protein and they contain all of the essential amino acids, so they provide complete protein. One hard-boiled egg has 6.29 grams of protein, which gives men 11 percent of their daily intake, while women get 14 percent. In a large egg, about 43 percent of the protein is found in the yolk.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: when was the civil rights commission created\ndocument: Civil Rights Act of 1957 Background: On September 9, 1957, President Dwight D. Eisenhower signed into law the Civil Rights Act of 1957. Originally proposed by Attorney General Herbert Brownell, the Act marked the first occasion since Reconstruction that the federal government undertook significant legislative action to protect civil rights.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: which functions does the sympathetic nervous system affect\ndocument: Stop blushing - With ETS The sympathetic nervous system has an active pushing function, the parasympathetic has mainly a relaxing function. The sympathetic nervous system is located to the sympathetic chain, which connects to skin, blood vessels and organs in the body cavity. The sympathetic chain is located on both sides of the spine and consists of ganglias.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: healthcare administrator salary\ndocument: - Healthcare Administrators mean or average salary is $43 per hour. The lowest 10% earn $26 per hour and those in the upper 10% earn more than $72.00 per hour. Annually. On an annual basis the median Healthcare Administrator salary is $89440.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: ebay paypal customer service number\ndocument: All The Secret Paypal/Ebay Email Addresses And Phone Numbers You Could Ever Want PayPal Phone Numbers: America & Canada. 1-408-967-5033 (TOLL NUMBER) Michael Oldenburg, HE WANTS TO HEAR YOUR COMPLAINTS! 1-408- 376-7514 (TOLL FAX Number) Ryan Downs, Senior Vice President Operations, PayPal, Inc. and eBay Inc. 1-402-935-2050 (Toll Number)",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what is average pmi rate\ndocument: How Much Does Private Mortgage Insurance Cost in 2014? But in most cases, a down payment below 20% brings the added cost of PMI. In 2014, the cost of private mortgage insurance ranges from 0.3% to 1.15% of the base loan amount, on average. This could increase your monthly payments anywhere from $50 to more than $100 a month.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: aflac cancer policy benefits\ndocument: - HOSPITAL CONFINEMENT BENEFIT. (This includes confinement in a U.S. government hospital.) AFLAC will pay $300 for each day any covered person is hospitalized. and charged as an inpatient for the first 30 days for cancer treatment. Benefits increase to $600 per day beginning with the 31st day of. continuous confinement.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: heroin addiction cost\ndocument: - Heroin (1-2 grams per day). The average heroin user is going to spend anywhere from $70 â $140 per day on their addiction. When figured out for the month that cost goes to $2,100 â $4,200 per month, when figured out annually, the cost is $25,200 â $50,400 per year.he average Vicodin abuser is going to spend about $60 â $120 per day on their addiction. When figured out for the month that cost goes up to $1,800 â $3,600 per month. When figured out annually, the numbers go to $21,600 â $43,200 per year.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: how fast is nissan gtr s\ndocument: Nissan GT-R Nissan states the GT-R can reach a top speed of 193 mph (311 km/h), Motor Trend recorded a top speed of 195.0 mph (313.8 km/h). In tests the original production model was shown to be capable of achieving 0-60 mph (97 km/h) times as low as 2.7 seconds using launch control..",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: liquid chlorophyll benefits for women\ndocument: Benefits of Liquid Chlorophyll Home > Self-Study Portal > Liquid Chlorophyll. Benefits of Liquid Chlorophyll. It is recommended that you take exactly 1 and 1/2 tbsp. of liquid chlorophyll in exactly 6 ounces of pure water in the morning immediately after dry skin brushing. This may be repeated in the evening between dinner and bedtime. Liquid chlorophyll provides numerous healthy benefits including the following: Builds a high blood count. Improves anemic conditions. Provides iron to heart tissues and other organs. Improves milk production and increases iron content in milk (in lactating women). Regulates menstruation. Revitalizes vascular system in the legs. Reduces varicose veins.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what are tuareg\ndocument: - The Tuareg are a mainly nomadic people who live in the semi-arid Sahel and arid Sahara in an area that overlaps with the modern nations of Mali, Niger, Nigeria, Burkina Faso, Algeria and Libya. They are known alternately as warriors, traders and pastoralists.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what does schlerosis mean\ndocument: - sclerosis. an induration or hardening, especially of a part from inflammation, or in disease of the interstitial substance. The term is used chiefly for such a hardening of the nervous system due to hyperplasia of the connective tissue or for hardening of the blood vessels.Called also induration. adj., adj sclerotÂ´ic.clerosis. an induration or hardening, especially of a part from inflammation, or in disease of the interstitial substance. The term is used chiefly for such a hardening of the nervous system due to hyperplasia of the connective tissue or for hardening of the blood vessels. Called also induration. adj., adj sclerotÂ´ic.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: population of christian county kentucky\ndocument: Christian County Population and Races Most / Least Educated Cities in KY. As of 2010-2014, the total population of Christian County is 74,459, which is 3.04% more than it was in 2000. The population growth rate is much lower than the state average rate of 8.45% and is much lower than the national average rate of 11.61%.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: how long can pee be stored\ndocument: - Urine should be stored in a fridge for no more than 24 hours for use in a lab analysis. Source: Britain's National Health Service (NHS): I cant post link :/ but Google NHS urine sample and you can see my source.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: ext. definition\ndocument: - Ext, ext or EXT may refer to: 1  Ext functor, used in the mathematical field of homological algebra. 2  Extended file system, a file system created for Linux; see also ext2, ext3 and ext4.  Ext (JavaScript library), a programming library used to build interactive web applications.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what is sacral colpopexy surgery\ndocument: - Sacral Colpopexy. 1  Sacral colpopexy is a surgical procedure designed for correction of prolapse of the vagina. It is an ideal procedure for those women who are sexually active but who have total prolapse of the vaginal canal. 2  The strap material used in the sacral colpopexy varies.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: cost remodel master bath\ndocument: - Then add that to the $4,000 for the typical materials used, and that already creates a bill in excess of $10,000. Then you have to account for the back-end expenses and provide some profit to the owner of the company. Thatâs why the cost of a typical bathroom remodel in the United States is about $16,000.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: can life be preserved in ice\ndocument: Death Cryonics (from Greek ÎºÏÏÎ¿Ï 'kryos-' meaning 'cold') is the low-temperature preservation of animals and humans who cannot be sustained by contemporary medicine, with the hope that healing and resuscitation may be possible in the future.owever, the idea of cryonics also includes preservation of people long after legal death because of the possibility that brain structures that encode memory and personality may still persist and be inferable in the future.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: where is toccoa, ga.\ndocument: Toccoa Toccoa, GA. Sponsored Topics. Toccoa is a city in Stephens County, Georgia, United States located approximately 50 miles (80 km) from Athens and approximately 90 miles (140 km) northeast of Atlanta. The population was 9,323 at the 2000 census. The city is the county seat of Stephens County.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what are the planets made from\ndocument: - Earth and the other three inner planets of our solar system (Mercury, Venus and Mars) are made of rock, containing common minerals like feldspars and metals like magnesium and aluminum. So is Pluto.The other planets are not solid. Jupiter, for instance, is made up mostly of trapped helium, hydrogen, and water.In our solar system, the four gas giants are Jupiter, Saturn, Neptune, and Uranus. Planets with their relative sizes to scale.The tiny bluish dot at the lower left is Earth.upiter, for instance, is made up mostly of trapped helium, hydrogen, and water. In our solar system, the four gas giants are Jupiter, Saturn, Neptune, and Uranus. Planets with their relative sizes to scale. The tiny bluish dot at the lower left is Earth.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: vocal intonation\ndocument: intonation 1. (Phonetics & Phonology) the sound pattern of phrases and sentences produced by pitch variation in the voice. 2. the act or manner of intoning. 3. an intoned, chanted, or monotonous utterance; incantation. 4. (Classical Music) music the opening of a piece of plainsong, sung by a soloist.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: when did recreational marijuana become legal in colorado?\ndocument: Marijuana becomes legal in Colorado: Frequently asked questions By Brady Dennis and Ariana Eunjung Cha By Brady Dennis and Ariana Eunjung Cha January 2, 2014. On Wednesday, Colorado became the first state to allow legal sales of marijuana for recreational use. Washington state will do the same this year, and other states might follow suit. Here are answers to some basic questions about marijuana, its effects on the body and the issues raised by legalization:",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: average weather conditions in xian china\ndocument: Xian Weather Home / Weather / Xian. Xian weather is mild with four distinct seasons - a warm but variable spring, a torrid and wet summer, a cool and rainy autumn and a dry and cold winter. The annual average temperature is 13.5C (56.3F).",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what is knockout mean\ndocument: Knockout A knockout (abbreviated to KO or K.O.) is a fight-ending, winning criterion in several full-contact combat sports, such as boxing, kickboxing, muay thai, mixed martial arts, karate, some forms of taekwondo and other sports involving striking.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: cost of granite kitchen counters\ndocument: Granite Countertop Prices The cost of a granite countertop will, of course, depend on the size of your surface area. However, the average granite countertop will cost approximately $50 to $100 per square foot. In addition to the size, the cost will also depend on how thick you want the slab to be. One way to reduce the cost of a granite countertop is by purchasing your choice through a wholesaler.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what is an avo\ndocument: What is an AVO? An AVO is an Apprehended Violence Order. It is an order to protect victims of domestic violence when they are fearful of future violence or threats to their safety. They are sometimes called restraining orders or protection orders. There are two types of AVOs:",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: where was jefferson during the writing of the bill of rights\ndocument: Did Thomas Jefferson write any of the US Constitution? Confidence votes 8. No. Jefferson did not write the Constitution or the Bill of Rights. He was in France during the Constitutional Convention and during the congressional debate over the Bill of Rights.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: meaning of delta e\ndocument: Delta E The Delta E, or Thor-Delta E was an American expendable launch system used for twenty-three orbital launches between 1965 and 1971. It was a member of the Delta family of rockets. The first stage was a Thor missile in the DSV-2C configuration, and the second stage was the Delta E, which was derived from the earlier Delta. Three Castor-1 solid rocket boosters were clustered around the first stage.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what does group 1 mean in the periodic table\ndocument: PERIODIC TABLE There are 18 groups (columns) in the periodic table. Group 1 (also known as the alkali metals) is the column on the far left of the table. Elements in the same group have similar, but not identical characteristics. This is because they all have the same number of electrons in their outermost shell.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: how many episodes are there in season 1 lost\ndocument: - Total, there are 121 episodes of Lost. Season 1: 25 episodes. Season 2: 24 episodes. Season 3: 23 episodes. Season 4: 14 episodes. Season 5: 17 episodes. Season 6: 18 episodes.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: cost of great dane puppy\ndocument: Great Dane Price: Why Theyâre Absolutely Worth It! (2017) Depending on where you adopt, fees can range up to $400. Purchasing a Great Dane from a breeder can cost between $600 and $3,000, depending on the breeder and the dog itself. The higher price tag usually comes with a show-quality dog, which you might not need if you're just in the market for a pet.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what does diosmin do for your veins\ndocument: Diosmin Diosmin is a potent bioflavonoid originating from citrus fruits and is closely related to other citrus bioflavonoids like rutin, quercetin, and hesperidin. Diosmin is widely celebrated for its ability to support the sufficiency and integrity of veins along with lymphatic flow.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what county is richland center wi\ndocument: Richland Center, Wisconsin Richland Center is a city in Richland County, Wisconsin, United States, which also serves as the county seat. The population was 5,184 at the 2010 census.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: who was appollonia in purple rain\ndocument: Apollonia Kotero Apollonia Kotero (born Patricia Apollonia Kotero on August 2, 1959 in Santa Monica, California) is an actress, singer, former model and talent manager of Mexican heritage. She is perhaps best known for co-starring in Prince 's 1984 film Purple Rain and for having been the lead singer in the girl group Apollonia 6.otero had originally recorded a version of the song  Manic Monday  for the 1984 album Apollonia 6. Written and composed by Prince, the song would later become a worldwide hit single for girl group The Bangles.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what is kaitlin snows real name\ndocument: Caitlin Snow Caitlin Snow. Caitlin Snow, played by Danielle Panabaker, works at Star Labs with Harrison Wells and Cisco Ramon. She specializes in bio-engineering and helped study Barry Allen while he was in a coma. She has a somewhat cold demeanor, which Barry points out, and she reveals that her fiancÃ©e was killed the night of the particle accelerator accident.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what is traditional for bridal gift?\ndocument: Wedding Q&A As you imply, the phrase is code for âWe prefer cash.â It seems an odd request on an Indian wedding invitation for several reasons. Cash is the typical and traditional wedding gift for an Indian bride and bridegroom, both from relatives and friends, and itâs often given in amounts ending in â1â for good luck. Tangible gifts are customary as well, usually something for the home.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: accidental husband cast\ndocument: The Accidental Husband The accidental husband is made up of an impressive list of actors. 1  Uma Thurman as Dr. Emmeline (Emma) Lloyd. 2  Jeffrey Dean Morgan as Patrick Sullivan. 3  Colin Firth as Richard Braxton.  Isabella Rossellini as Frau Greta 1  Bollenbecker. Keir Dullea as Herr Karl Bollenbecker.  Sam Shepard as Wilder 1  Lloyd. Kristina Klebe as Katerina Bollenbecker.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: how many people killed by white supremacists\ndocument: - Part 3: In 1898, White Supremacists Killed 60+ African Americans in One of Deadliest Mass Shootings in U.S. Daily News Digest Our Daily Digest brings Democracy Now! to your inbox each morning.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: is methylphenidate the most common adhd medication?\ndocument: Treatment for Attention Deficit Hyperactivity Disorder (ADHD) Medications Used to Treat ADHD. Stimulant medications commonly prescribed for attention deficit disorder include methylphenidate (Ritalin, Concerta, Metadate, Methylin) and certain amphetamines (Dexedrine, Dextrostat, Adderall). Methylphenidate is a short acting drug, and in older forms, had to be taken multiple times a day.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what does union facilitator mean\ndocument: Definitions &Translations Facilitator. A facilitator is someone who helps a group of people understand their common objectives and assists them to plan to achieve them without taking a particular position in the discussion.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: is sugar made from beets\ndocument: How Beet Sugar is Made - the Basic Story How Beet Sugar is Made-the Basic Story. White beet sugar is made from the beets in a single process, rather than the two steps involved with cane sugar.ecause the beets have come from the ground they are much dirtier than sugar cane and have to be thoroughly washed and separated from any remaining beet leaves, stones and other trash material before processing. Extraction. The processing starts by slicing the beets into thin chips.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what is the function of the reticular activating system\ndocument: What is the Reticular Activating System? The reticular activating system (RAS) is a part of the mammalian brain located in the brain stem. In human biology, it is believed to play a role in many important functions, including sleep and waking, behavioral motivation, breathing, and the beating of the heart.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: hawaiian name meaning\ndocument: - For Hawaiians there is an inseparable connection to the universe, land and sea that is reflected in the unique meanings of their names. 1  Anakoni Worthy of admiration or praise. 2  Ano Immaculate. 3  Anuhea Mist of coolness.  Aolani Heavenly or beautiful 1  cloud. Aoloa Distinguished person.  Aouli Blue 1  sky. Apikalia My father's delight.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: which of the following is the most prevalent form of diabetes\ndocument: - Diabetes is a problem with your body that causes blood glucose (sugar) levels to rise higher than normal. This is also called hyperglycemia. Type 2 diabetes is the most common form of diabetes.If you have type 2 diabetes your body does not use insulin properly. This is called insulin resistance. At first, your pancreas makes extra insulin to make up for it.iabetes is a problem with your body that causes blood glucose (sugar) levels to rise higher than normal. This is also called hyperglycemia. Type 2 diabetes is the most common form of diabetes.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what is sugar soap\ndocument: What Is Sugar Soap? Sugar soap is used to clean and prepare walls for painting or wallpapering, and is very useful in cleaning nicotine stains, grease, pet odors, germs and bacteria, sanitizing the interior walls and floorboards of a desired area.ugar is not an ingredient in sugar soap, but the dry form of some brands of this soap resembles sugar crystals, resulting in the name. In the U.S., a comparable cleaning product is TSP, also known as trisodium phosphate.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: is hugo a girl or boys name\ndocument: What does Hugo mean? Hugo [hugo]â² as a boys' name is pronounced HEW-goh. It is of Latin, Old French and Old German origin, and the meaning of Hugo is soul, mind, intellect. Latinized form of Hugh, derived from hug. The name was used since medieval times. ASSOCIATED WITH soul (life), medieval.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  },
+  {
+    "instruction": "Assess the relevance of the query to the document using a binary scale (true or false):\n* true: relevant - the document directly addresses the query or provides necessary information.\n* false: not relevant - the document is unrelated.\nWrite 'Answer: ' followed by only your rating (true or false).",
+    "input": "query: what color of lipstick should i wear maybelline\ndocument: 7 Lipsticks That Will Make Your Teeth Look Whiter, Brighter, And More Fabulous 3. Maybelline Color Sensational Vivids In Fuchsia Flash. If you aren't a fan of red, opt for a bright pink option instead for whiter-looking teeth. Choosing a shade with blue undertones will make your teeth look as white as can be. Maybelline Lipstick, $6, Amazon.",
+    "output": "<think>\n\n</think> \nAnswer: true"
+  }
+]

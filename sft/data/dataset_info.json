@@ -1,0 +1,55 @@
+{
+  "_comment": "Subset of dataset_info.json that covers all SFT yamls in this release. Place this file at the LLaMA-Factory `data/` directory at training time, alongside the actual jsonl/json files.",
+  "r1_think_new": {
+    "file_name": "new_train_think.json",
+    "_use": "Stage I SFT DS-CoT \u2014 DeepSeek-R1 distilled rationales (~380K)"
+  },
+  "r1_nothink_new": {
+    "file_name": "new_train_nothink.json",
+    "_use": "Stage I SFT noCoT \u2014 same examples, empty <think> block"
+  },
+  "r1_think_gemini_30w_more": {
+    "file_name": "new_train_think_gemini_30w_more.json",
+    "_use": "Stage I SFT Gem-CoT \u2014 Gemini-3-Pro distilled rationales (~350K)"
+  },
+  "r1_think_gemini_30w_moretag": {
+    "file_name": "sampled_subset_gemini_30w_more_filtered.json",
+    "_use": "Stage II Mtag-CoT \u2014 same Gemini examples + 0-4 fine-grained tag"
+  },
+  "r1_nothink_gemini_30w_moretag": {
+    "file_name": "sampled_subset_gemini_30w_more_filtered_nothink.json",
+    "_use": "Stage II Mtag-noCoT \u2014 Mtag examples with empty <think> block"
+  },
+  "r1_thinkonly_new": {
+    "file_name": "new_train_onlythink.json",
+    "_use": "Stage II Decouple stage 1 \u2014 output stops at </think>"
+  },
+  "r1_thinkinput_new": {
+    "file_name": "new_train_think_input.json",
+    "_use": "Stage II Decouple stage 2 \u2014 <think> block prepended to input, output is only Answer:"
+  },
+  "scaling_10k_cot": {
+    "file_name": "scaling_datasets/ds_train_10k_with_think.json",
+    "_use": "Fig 1 / Fig 4 data-scaling, CoT, 10k"
+  },
+  "scaling_10k_nocot": {
+    "file_name": "scaling_datasets/ds_train_10k_nothink.json",
+    "_use": "Fig 1 / Fig 4 data-scaling, noCoT, 10k"
+  },
+  "scaling_100k_cot": {
+    "file_name": "scaling_datasets/ds_train_100k_with_think.json",
+    "_use": "Fig 1 / Fig 4 data-scaling, CoT, 100k"
+  },
+  "scaling_100k_nocot": {
+    "file_name": "scaling_datasets/ds_train_100k_nothink.json",
+    "_use": "Fig 1 / Fig 4 data-scaling, noCoT, 100k"
+  },
+  "scaling_200k_cot": {
+    "file_name": "scaling_datasets/ds_train_200k_with_think.json",
+    "_use": "Fig 1 / Fig 4 data-scaling, CoT, 200k"
+  },
+  "scaling_200k_nocot": {
+    "file_name": "scaling_datasets/ds_train_200k_nothink.json",
+    "_use": "Fig 1 / Fig 4 data-scaling, noCoT, 200k"
+  }
+}

@@ -1,0 +1,26 @@
+# Anonymous-GitHub upload exclusion list (sft/data/).
+#
+# Full training jsonl files are kept on disk for local reproduction
+# but are too large for the anonymous GitHub 100 MB single-file limit.
+# We commit only `dataset_info.json`, the `samples/` head previews,
+# and any reconstruction scripts; the heavy jsonl stay local.
+#
+# Reviewers reproduce the missing files by either (a) following the
+# README steps that point to Rank1 + Gemini-3-Pro distillation, or
+# (b) running data_construction/get_scaling_data.py for the scaling
+# subsets.
+
+# Core supervision jsonl files (300 MB – 860 MB each)
+new_train_think.json
+new_train_nothink.json
+new_train_think_gemini_30w_more.json
+sampled_subset_gemini_30w_more_filtered.json
+sampled_subset_gemini_30w_more_filtered_nothink.json
+new_train_onlythink.json
+new_train_think_input.json
+
+# Data-scaling jsonl files for Fig 1 / Fig 4 (8 MB – 395 MB each)
+scaling_datasets/
+
+# Anything ad-hoc the user might drop locally
+*.tmp

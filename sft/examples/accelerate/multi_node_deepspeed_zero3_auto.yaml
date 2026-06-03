@@ -1,0 +1,24 @@
+# multi_node_deepspeed_zero3_auto.yaml
+# 通用多节点 ZeRO-3 配置 (gradient_accumulation_steps 由训练 yaml 决定)
+compute_environment: LOCAL_MACHINE
+deepspeed_config:
+  deepspeed_multinode_launcher: standard
+  gradient_accumulation_steps: 32
+  gradient_clipping: 1.0
+  offload_optimizer_device: none
+  offload_param_device: none
+  zero_stage: 3
+  zero3_init_flag: true
+  zero3_gather_16bit_weights_on_model_save: true
+distributed_type: DEEPSPEED
+downcast_bf16: 'no'
+fsdp_config: {}
+machine_rank: 0
+main_training_function: main
+mixed_precision: bf16
+num_machines: 2
+num_processes: 16
+rdzv_backend: static
+same_network: true
+tpu_env: []
+use_cpu: false
